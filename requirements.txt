@@ -1,0 +1,6 @@
+aiogram==3.4.1
+SQLAlchemy==2.0.25
+greenlet
+asyncpg
+apscheduler
+python-dotenv

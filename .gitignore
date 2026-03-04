@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+scheduler_jobs.sqlite
+ruhiyat.db
+.DS_Store
